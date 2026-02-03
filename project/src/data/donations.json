@@ -1,0 +1,25 @@
+{
+  "donations": [
+    {
+      "id": "d1",
+      "amount": 50,
+      "ngoId": "1",
+      "date": "2024-03-01",
+      "message": "Supporting education for all!"
+    },
+    {
+      "id": "d2",
+      "amount": 75,
+      "ngoId": "2",
+      "date": "2024-03-05",
+      "message": "For cleaner oceans"
+    },
+    {
+      "id": "d3",
+      "amount": 100,
+      "ngoId": "3",
+      "date": "2024-03-10",
+      "message": "Fighting hunger together"
+    }
+  ]
+}
